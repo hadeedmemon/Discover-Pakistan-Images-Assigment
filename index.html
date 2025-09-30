@@ -4,55 +4,103 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Discover Pakistan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-color: #f9f9f9;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background: #004d40;
+            color: white;
+        }
+        header img {
+            height: 60px;
+            margin-right: 15px;
+        }
+        header h1 {
+            font-size: 22px;
+            margin: 0;
+        }
+        header p {
+            font-size: 14px;
+            margin: 0;
+            color: #e0f7fa;
+        }
+        h2 {
+            margin-top: 30px;
+            font-size: 28px;
+            color: #333;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        figure {
+            width: 300px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        figure:hover {
+            transform: scale(1.05);
+        }
+        figure img {
+            width: 100%;
+            height: auto;
+        }
+        figcaption {
+            padding: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
 </head>
 <body>
-    <h1>
+
+    <!-- Top Banner -->
+    <header>
+        <div>
+            <h1>Discover Pakistan</h1>
+            <p>From Mountains to Seas – Every corner tells a story.</p>
+        </div>
+    </header>
+
+    <!-- Main Title -->
+    <h2>Famous Places of Pakistan</h2>
+
+    <!-- Gallery Section -->
+    <div class="gallery">
         <figure>
-        <img src="Image/banner.gif" alt="Discover Pakistan – From Mountains to Seas" width="1600" height="500">
-            <p>
-                <figcaption>
-                    Discover Pakistan — a land where history, culture, and nature come together. 
-                    From the snow-capped peaks of the north to the golden beaches of the south, 
-                    every corner tells a story worth exploring..
-                </figcaption>
-            </p>
-            </figure>
-            </h1>
-        <h1>Famous Places of Pakistan</h1>
+            <img src="Image/seaview.gif" alt="Karachi Beach" title="Karachi Beach">
+            <figcaption>A stunning view of the Arabian Sea with Karachi’s cityscape in the backdrop.</figcaption>
+        </figure>
+
         <figure>
-            <img src="Image/seaview.gif" alt="Karachi Beach" title="Karachi Beach" width="500px" height="282px">
-            <p>
-                <figcaption>
-                    A stunning view of the Arabian Sea with Karachi’s cityscape in the backdrop.
-                </figcaption>
-            </p>
-        </figure>
-        
-
-            <img src="Image/Shahiqila.gif" alt="Historic Lahore Fort" title="Historic Lahore Fort" width="500px" height="282px">
-            <p>
-                <figcaption>
-                    The magnificent Lahore Fort — a timeless symbol of Mughal architecture.
-                </figcaption>
-            </p>
+            <img src="Image/Shahiqila.gif" alt="Historic Lahore Fort" title="Historic Lahore Fort">
+            <figcaption>The magnificent Lahore Fort — a timeless symbol of Mughal architecture.</figcaption>
         </figure>
 
-        <img src="Image/Murre.gif" alt="Murree Hills Snow" title="Murree Hills Snow" width="500px" height="282px">
-            <p>
-                <figcaption>
-                    Snow-covered Murree Hills — a favorite holiday destination of Pakistan.
-                </figcaption>
-            </p>
+        <figure>
+            <img src="Image/Murre.gif" alt="Murree Hills Snow" title="Murree Hills Snow">
+            <figcaption>Snow-covered Murree Hills — a favorite holiday destination of Pakistan.</figcaption>
         </figure>
 
-
-
-        <img src="Image/Hunza Valie.gif" alt="Hunza Valley Mountains" title="Hunza Valley Mountains" width="500px" height="282px">
-            <p>
-                <figcaption>
-                    Hunza Valley — surrounded by majestic mountains and breathtaking scenery.
-                </figcaption>
-            </p>
+        <figure>
+            <img src="Image/Hunza Valie.gif" alt="Hunza Valley Mountains" title="Hunza Valley Mountains">
+            <figcaption>Hunza Valley — surrounded by majestic mountains and breathtaking scenery.</figcaption>
         </figure>
+    </div>
+
 </body>
 </html>
